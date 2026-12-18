@@ -1,16 +1,27 @@
-## Hi there 👋
+# Good morning, I'm GreenKoala15
 
-<!--
-**GreenKoala15/GreenKoala15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer. Less talk, more commits.
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Open source believer. Writing from Phoenix, US.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I build with
+
+- Go & Docker, Dart, Lua, Rust & WebAssembly, Swift, Python & FastAPI, Scala
+
+## Currently
+
+- 📚 Learning Lua and Ruby
+- 🔨 Building a bot for personal use
+- 🧪 Exploring APIs
+
+## Curious about
+
+- type systems
+- Linux
+- clean code
+
+## Languages
+
+- Conversational Hindi
+
+_Thanks for reading — feel free to look around._
